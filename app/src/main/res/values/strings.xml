@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ExpenseTracker</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="total_0_00">Total: $0.00</string>
+    <string name="total_x20b9_0_00">Total : ₹0.00</string>
+    <string name="reset_all">Reset all</string>
+    <string name="delete">Delete</string>
+</resources>
